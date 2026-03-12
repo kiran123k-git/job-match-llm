@@ -1,0 +1,1 @@
+Name: Priya Reddy Skills: Python, NLP, PyTorch, Data Analysis Experience: ML Intern at DataSpark (8 months) Projects: Sentiment Analysis for Product Reviews Projects: Resume Classification System Education: B.Tech in Artificial Intelligence

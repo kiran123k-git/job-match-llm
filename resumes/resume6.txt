@@ -1,0 +1,6 @@
+Name: Ananya Das
+Skills: Python, NLP, HuggingFace, Data Processing
+Experience: AI Intern at NeuralLabs (7 months)
+Projects: Text Summarization Tool
+Projects: AI Resume Parser
+Education: B.Tech in Artificial Intelligence

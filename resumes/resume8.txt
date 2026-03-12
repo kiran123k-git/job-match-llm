@@ -1,0 +1,4 @@
+Name: Kavya Nair Skills: Python, Deep Learning, PyTorch, NLP Experience: AI Developer Intern at VisionAI (6 months) Projects: Image Caption Generator Projects: AI-based Resume Job Matching System Education: B.Tech in Information Technology
+
+
+

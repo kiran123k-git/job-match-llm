@@ -1,0 +1,6 @@
+Name: Karan Gupta
+Skills: Python, Machine Learning, TensorFlow, APIs
+Experience: Junior AI Engineer at TechSolutions (1 year)
+Projects: Fraud Detection Model
+Projects: Smart Email Classification System
+Education: B.Tech in Computer Engineering

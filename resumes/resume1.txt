@@ -1,0 +1,6 @@
+Name: Rahul Sharma
+Skills: Python, Machine Learning, TensorFlow, SQL
+Experience: AI Engineer Intern at TechNova (6 months)
+Projects: Resume Screening AI System
+Projects: Chatbot for Customer Support
+Education: B.Tech in Computer Science

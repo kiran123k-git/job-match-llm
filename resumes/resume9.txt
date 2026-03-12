@@ -1,0 +1,6 @@
+Name: Aditya Singh
+Skills: Python, Machine Learning, TensorFlow, Pandas
+Experience: AI Intern at IntelliTech (6 months)
+Projects: Job Description Classification Model
+Projects: Movie Recommendation System
+Education: B.Tech in Computer Science

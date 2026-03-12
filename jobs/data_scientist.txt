@@ -1,0 +1,11 @@
+Job Title: Data Scientist
+
+Required Skills:
+Python
+Statistics
+Machine Learning
+Data Visualization
+SQL
+
+Responsibilities:
+Analyze data, build predictive models, and generate insights.

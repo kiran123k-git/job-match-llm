@@ -1,0 +1,10 @@
+Job Title: AI Engineer
+
+Required Skills:
+Python
+Machine Learning
+Deep Learning
+Natural Language Processing
+
+Responsibilities:
+Develop AI models and build ML pipelines.

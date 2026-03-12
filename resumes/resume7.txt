@@ -1,0 +1,6 @@
+Name: Rohit Verma
+Skills: Python, Machine Learning, Scikit-learn, SQL
+Experience: ML Engineer Intern at DataBridge (9 months)
+Projects: Recommendation System for E-commerce
+Projects: Spam Email Detection Model
+Education: B.Tech in Computer Science
